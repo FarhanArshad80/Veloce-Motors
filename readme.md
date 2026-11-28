@@ -52,6 +52,8 @@ car/
 
 ## ▶️ Getting Started
 
+You need Node.js 20.19+ or 22.12+ (Vite 7 does not run on Node 18). With nvm, `nvm use` picks up the version from `.nvmrc`.
+
 ```bash
 git clone https://github.com/FarhanArshad80/Veloce-Motors.git
 cd Veloce-Motors
