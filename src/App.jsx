@@ -165,6 +165,9 @@ export default function App() {
               src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=90"
               alt="Luxury sports car"
               className="hero-car-image"
+              // The largest thing on screen when the page opens, so it is
+              // fetched ahead of the scripts and below-the-fold images.
+              fetchPriority="high"
             />
 
             <div className="hero-image-overlay"></div>
