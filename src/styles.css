@@ -17,6 +17,9 @@
 
 html {
   scroll-behavior: smooth;
+  /* The whole site is dark, so ask for dark selects, date pickers and
+     scrollbars instead of the browser's light defaults. */
+  color-scheme: dark;
 }
 
 body {
