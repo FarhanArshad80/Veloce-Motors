@@ -2,6 +2,8 @@
 
 A sleek, interactive web application built with React and Vite for exploring vehicle lineups, inspecting car details, and managing maintenance information.
 
+**Live demo:** https://farhanarshad80.github.io/Veloce-Motors/
+
 ## 🚀 Features in Veloce Motors
 
 * **Dynamic Car Showcase**: Browse an interactive grid of available vehicles using reusable card components.
