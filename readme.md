@@ -2,7 +2,7 @@
 
 A sleek, interactive web application built with React and Vite for exploring vehicle lineups, inspecting car details, and managing maintenance information.
 
-**Live demo:** https://farhanarshad80.github.io/Veloce-Motors/
+**Live demo:** https://car-psi.vercel.app/
 
 ## 🚀 Features in Veloce Motors
 
